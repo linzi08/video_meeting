@@ -1,0 +1,141 @@
+[23:18:11][main] DPI 感知: PER_MONITOR_AWARE_V2 已启用
+[23:18:11][main] main() 入口
+[23:18:11][main] video_meeting 客户端启动 (url=wss://127.0.0.1:4443 room=diag name=diag)
+[23:18:11][media] [编码] 硬件 H264 可用（Intel® Quick Sync Video H.264 Encoder MFT）→ 优先级: MF硬编 > 内建软编兜底
+[23:18:11][media] [解码] 优先级: MF硬件(三厂) > 微软软解 MFT > 内建软解 VP8/VP9 兜底
+[23:18:11][media] 已注入 MF 组合编解码器工厂到 libmediasoupclient（硬编解生效）
+[23:18:11][render] 渲染器启动 (tearing 模式=关闭)
+[23:18:11][main] 渲染器已启动
+[23:18:11][main] RoomClient 已启动，进入交互循环
+
+[会中] m 麦克风 | v 摄像头 | c 屏幕共享 | r ICE重启 | s 统计 | q 退出
+
+[23:18:11][room] 连接信令服务器 wss://127.0.0.1:4443 (roomId=diag peerId=c-a8aa7c1589dc4eae)...
+[23:18:11][ws] Connect URL: wss://127.0.0.1:4443/?roomId=diag&peerId=c-a8aa7c1589dc4eae
+[23:18:11][ws] [DEBUG] 1. setUrl
+[23:18:11][ws] [DEBUG] 2. setExtraHeaders (protoo, Origin=auto)
+[23:18:11][ws] [DEBUG] 3. setTLSOptions (insecure=1)
+[23:18:11][ws] [DEBUG] 4. setPingInterval=15
+[23:18:11][ws] [DEBUG] 5. setOnMessageCallback
+[23:18:11][ws] [DEBUG] 6. ws_.connect(5) with external timeout 6s ...
+[23:18:11][ws] [DEBUG] 6. ws_.connect() returned: success=0 errorStr=Expecting status 101 (Switching Protocol), got 403 status connecting to wss://127.0.0.1:4443/?roomId=diag&peerId=c-a8aa7c1589dc4eae, HTTP Status line: HTTP/1.1 403 Forbidden
+
+[23:18:11][ws] 连接失败: Expecting status 101 (Switching Protocol), got 403 status connecting to wss://127.0.0.1:4443/?roomId=diag&peerId=c-a8aa7c1589dc4eae, HTTP Status line: HTTP/1.1 403 Forbidden
+
+[23:18:11][room] 信令连接失败: 连接失败: Expecting status 101 (Switching Protocol), got 403 status connecting to wss://127.0.0.1:4443/?roomId=diag&peerId=c-a8aa7c1589dc4eae, HTTP Status line: HTTP/1.1 403 Forbidden
+
+[23:18:11][protoo] Close() 被调用
+[23:18:11][ws] Close() 被调用
+[23:18:11][ws] Close: ws_.close() 完成
+[23:18:11][ws] Close: ws_.stop() 完成
+[23:18:11][ws] Close: 完成
+[23:18:11][protoo] Close: ws_ 已关闭，唤醒 pending 请求...
+[23:18:11][protoo] Close: 完成 (已清理 0 个 pending)
+[23:18:11][protoo] Close() 被调用
+[23:18:11][ws] Close() 被调用
+[23:18:11][ws] Close: ws_.close() 完成
+[23:18:11][ws] Close: ws_.stop() 完成
+[23:18:11][ws] Close: 完成
+[23:18:11][protoo] Close: ws_ 已关闭，唤醒 pending 请求...
+[23:18:11][protoo] Close: 完成 (已清理 0 个 pending)
+[23:18:11][room] TeardownMedia: 开始拆除媒体对象...
+[23:18:11][room] TeardownMedia: 完成
+[23:18:11][room] 连接断开：第 1/30 次重连，0.5s 后重试（复用 peerId=c-a8aa7c1589dc4eae）
+[23:18:11][render] D3D11 设备: Intel(R) UHD Graphics
+[23:18:11][render] [诊断] 测试图案模式=关 (VM_TEST_PATTERN=1 可开启)
+[23:18:11][render] [诊断-采样] 采样器已创建，Filter=POINT, Address=CLAMP
+[23:18:11][render] 渲染线程: InitD3D 失败，渲染将不可用
+[23:18:11][room] 连接信令服务器 wss://127.0.0.1:4443 (roomId=diag peerId=c-a8aa7c1589dc4eae)...
+[23:18:11][ws] Connect URL: wss://127.0.0.1:4443/?roomId=diag&peerId=c-a8aa7c1589dc4eae
+[23:18:11][ws] [DEBUG] 1. setUrl
+[23:18:11][ws] [DEBUG] 2. setExtraHeaders (protoo, Origin=auto)
+[23:18:11][ws] [DEBUG] 3. setTLSOptions (insecure=1)
+[23:18:11][ws] [DEBUG] 4. setPingInterval=15
+[23:18:11][ws] [DEBUG] 5. setOnMessageCallback
+[23:18:11][ws] [DEBUG] 6. ws_.connect(5) with external timeout 6s ...
+[23:18:11][ws] [DEBUG] 6. ws_.connect() returned: success=0 errorStr=Expecting status 101 (Switching Protocol), got 403 status connecting to wss://127.0.0.1:4443/?roomId=diag&peerId=c-a8aa7c1589dc4eae, HTTP Status line: HTTP/1.1 403 Forbidden
+
+[23:18:11][ws] 连接失败: Expecting status 101 (Switching Protocol), got 403 status connecting to wss://127.0.0.1:4443/?roomId=diag&peerId=c-a8aa7c1589dc4eae, HTTP Status line: HTTP/1.1 403 Forbidden
+
+[23:18:11][room] 信令连接失败: 连接失败: Expecting status 101 (Switching Protocol), got 403 status connecting to wss://127.0.0.1:4443/?roomId=diag&peerId=c-a8aa7c1589dc4eae, HTTP Status line: HTTP/1.1 403 Forbidden
+
+[23:18:11][protoo] Close() 被调用
+[23:18:11][ws] Close() 被调用
+[23:18:11][ws] Close: ws_.close() 完成
+[23:18:11][ws] Close: ws_.stop() 完成
+[23:18:11][ws] Close: 完成
+[23:18:11][protoo] Close: ws_ 已关闭，唤醒 pending 请求...
+[23:18:11][protoo] Close: 完成 (已清理 0 个 pending)
+[23:18:11][protoo] Close() 被调用
+[23:18:11][ws] Close() 被调用
+[23:18:11][ws] Close: ws_.close() 完成
+[23:18:11][ws] Close: ws_.stop() 完成
+[23:18:11][ws] Close: 完成
+[23:18:11][protoo] Close: ws_ 已关闭，唤醒 pending 请求...
+[23:18:11][protoo] Close: 完成 (已清理 0 个 pending)
+[23:18:11][room] TeardownMedia: 开始拆除媒体对象...
+[23:18:11][room] TeardownMedia: 完成
+[23:18:11][room] 连接断开：第 2/30 次重连，2.0s 后重试（复用 peerId=c-a8aa7c1589dc4eae）
+[23:18:13][room] 连接信令服务器 wss://127.0.0.1:4443 (roomId=diag peerId=c-a8aa7c1589dc4eae)...
+[23:18:13][ws] Connect URL: wss://127.0.0.1:4443/?roomId=diag&peerId=c-a8aa7c1589dc4eae
+[23:18:13][ws] [DEBUG] 1. setUrl
+[23:18:13][ws] [DEBUG] 2. setExtraHeaders (protoo, Origin=auto)
+[23:18:13][ws] [DEBUG] 3. setTLSOptions (insecure=1)
+[23:18:13][ws] [DEBUG] 4. setPingInterval=15
+[23:18:13][ws] [DEBUG] 5. setOnMessageCallback
+[23:18:13][ws] [DEBUG] 6. ws_.connect(5) with external timeout 6s ...
+[23:18:13][ws] [DEBUG] 6. ws_.connect() returned: success=0 errorStr=Expecting status 101 (Switching Protocol), got 403 status connecting to wss://127.0.0.1:4443/?roomId=diag&peerId=c-a8aa7c1589dc4eae, HTTP Status line: HTTP/1.1 403 Forbidden
+
+[23:18:13][ws] 连接失败: Expecting status 101 (Switching Protocol), got 403 status connecting to wss://127.0.0.1:4443/?roomId=diag&peerId=c-a8aa7c1589dc4eae, HTTP Status line: HTTP/1.1 403 Forbidden
+
+[23:18:13][room] 信令连接失败: 连接失败: Expecting status 101 (Switching Protocol), got 403 status connecting to wss://127.0.0.1:4443/?roomId=diag&peerId=c-a8aa7c1589dc4eae, HTTP Status line: HTTP/1.1 403 Forbidden
+
+[23:18:13][protoo] Close() 被调用
+[23:18:13][ws] Close() 被调用
+[23:18:13][ws] Close: ws_.close() 完成
+[23:18:13][ws] Close: ws_.stop() 完成
+[23:18:13][ws] Close: 完成
+[23:18:13][protoo] Close: ws_ 已关闭，唤醒 pending 请求...
+[23:18:13][protoo] Close: 完成 (已清理 0 个 pending)
+[23:18:13][protoo] Close() 被调用
+[23:18:13][ws] Close() 被调用
+[23:18:13][ws] Close: ws_.close() 完成
+[23:18:13][ws] Close: ws_.stop() 完成
+[23:18:13][ws] Close: 完成
+[23:18:13][protoo] Close: ws_ 已关闭，唤醒 pending 请求...
+[23:18:13][protoo] Close: 完成 (已清理 0 个 pending)
+[23:18:13][room] TeardownMedia: 开始拆除媒体对象...
+[23:18:13][room] TeardownMedia: 完成
+[23:18:13][room] 连接断开：第 3/30 次重连，3.8s 后重试（复用 peerId=c-a8aa7c1589dc4eae）
+[23:18:16][main] 主循环心跳 (运行 5s)
+[23:18:17][room] 连接信令服务器 wss://127.0.0.1:4443 (roomId=diag peerId=c-a8aa7c1589dc4eae)...
+[23:18:17][ws] Connect URL: wss://127.0.0.1:4443/?roomId=diag&peerId=c-a8aa7c1589dc4eae
+[23:18:17][ws] [DEBUG] 1. setUrl
+[23:18:17][ws] [DEBUG] 2. setExtraHeaders (protoo, Origin=auto)
+[23:18:17][ws] [DEBUG] 3. setTLSOptions (insecure=1)
+[23:18:17][ws] [DEBUG] 4. setPingInterval=15
+[23:18:17][ws] [DEBUG] 5. setOnMessageCallback
+[23:18:17][ws] [DEBUG] 6. ws_.connect(5) with external timeout 6s ...
+[23:18:17][ws] [DEBUG] 6. ws_.connect() returned: success=0 errorStr=Expecting status 101 (Switching Protocol), got 403 status connecting to wss://127.0.0.1:4443/?roomId=diag&peerId=c-a8aa7c1589dc4eae, HTTP Status line: HTTP/1.1 403 Forbidden
+
+[23:18:17][ws] 连接失败: Expecting status 101 (Switching Protocol), got 403 status connecting to wss://127.0.0.1:4443/?roomId=diag&peerId=c-a8aa7c1589dc4eae, HTTP Status line: HTTP/1.1 403 Forbidden
+
+[23:18:17][room] 信令连接失败: 连接失败: Expecting status 101 (Switching Protocol), got 403 status connecting to wss://127.0.0.1:4443/?roomId=diag&peerId=c-a8aa7c1589dc4eae, HTTP Status line: HTTP/1.1 403 Forbidden
+
+[23:18:17][protoo] Close() 被调用
+[23:18:17][ws] Close() 被调用
+[23:18:17][ws] Close: ws_.close() 完成
+[23:18:17][ws] Close: ws_.stop() 完成
+[23:18:17][ws] Close: 完成
+[23:18:17][protoo] Close: ws_ 已关闭，唤醒 pending 请求...
+[23:18:17][protoo] Close: 完成 (已清理 0 个 pending)
+[23:18:17][protoo] Close() 被调用
+[23:18:17][ws] Close() 被调用
+[23:18:17][ws] Close: ws_.close() 完成
+[23:18:17][ws] Close: ws_.stop() 完成
+[23:18:17][ws] Close: 完成
+[23:18:17][protoo] Close: ws_ 已关闭，唤醒 pending 请求...
+[23:18:17][protoo] Close: 完成 (已清理 0 个 pending)
+[23:18:17][room] TeardownMedia: 开始拆除媒体对象...
+[23:18:17][room] TeardownMedia: 完成
+[23:18:17][room] 连接断开：第 4/30 次重连，8.0s 后重试（复用 peerId=c-a8aa7c1589dc4eae）

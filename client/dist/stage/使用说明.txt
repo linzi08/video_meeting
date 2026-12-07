@@ -1,0 +1,35 @@
+﻿视频会议客户端 v1.0.0
+========================================
+
+【运行环境】
+  * Windows 10 / 11 64 位
+  * 无需安装 VC++ 运行库，无需其它第三方 DLL（单文件即可运行）
+  * 硬件编解码依赖显卡驱动（Intel / NVIDIA / AMD），无硬件时自动软件编码
+
+【快速开始】
+  1) 双击 client.exe 打开大厅
+  2) 服务器地址填 wss://<服务器IP>:4443
+  3) 房间号、昵称随意填写，点“加入”
+     （地址会被记住，下次自动填好）
+
+【命令行用法】
+  client.exe --url wss://192.168.1.10:4443 --room demo --name alice
+  client.exe --room demo --auto-join                   直接入会，跳过大厅
+  client.exe --url ... --pattern                       无摄像头 / 同机多开第二个实例
+  client.exe --url ... --screen --screen-fps 15        入会并共享屏幕
+  client.exe --url ... --no-hw                         强制软件编解码（排障用）
+  client.exe --url ... --stun stun:IP:3478 --turn turn:IP:3478 ^
+             --turn-user 用户名 --turn-pass 密码         跨公网走 TURN
+
+  会中按键：m 静音 | v 摄像头开关 | c 屏幕共享 | r ICE 重启 | s 统计 | q 退出
+
+【配置与日志】
+  %APPDATA%\video_meeting\ui_config.json    上次填写的服务器/房间/昵称
+  %APPDATA%\video_meeting\client_log.txt    运行日志（排查问题请提供此文件）
+
+【常见问题】
+  * 加入超时：确认服务器 4443 端口可达、防火墙/安全组已放行
+  * 有画面无声音：检查系统默认录音设备与麦克风权限
+  * 跨公网只有一方有画面：服务器需配置 announcedIp，并放行 40000-40100
+    UDP/TCP；NAT 严格时需配置 STUN/TURN
+  * 杀毒软件拦截：程序未做数字签名，提示时选择“仍要运行”
